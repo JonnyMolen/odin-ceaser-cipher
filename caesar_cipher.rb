@@ -51,4 +51,4 @@ def caesar_cipher(word, shift)
   result
 end
 
-puts caesar_cipher("Zoo!", 5)
+puts caesar_cipher("What a string", 5)
